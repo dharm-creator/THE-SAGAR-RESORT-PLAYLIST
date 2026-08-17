@@ -1,0 +1,6 @@
+{
+  "name": "The Sagar Resort - Desert Harmonies",
+  "description": "An immersive nostalgic musical experience inspired by the golden sandstone courtyard, folk melodies, and twilight desert nights at The Sagar Resort, Bikaner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

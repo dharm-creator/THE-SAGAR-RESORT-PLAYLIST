@@ -1,0 +1,37 @@
+[
+  {
+    "id": "all",
+    "name": "All Songs",
+    "description": "Complete resort music collection",
+    "icon": "Disc3",
+    "isDefault": true
+  },
+  {
+    "id": "90s",
+    "name": "90s",
+    "description": "Evergreen 90s Golden Era Classics & Melodies",
+    "icon": "Radio",
+    "isDefault": true
+  },
+  {
+    "id": "lofi-vibes",
+    "name": "Lofi Vibes",
+    "description": "Chill, slow & relaxing lofi courtyard aesthetic vibes",
+    "icon": "Headphones",
+    "isDefault": true
+  },
+  {
+    "id": "party",
+    "name": "Party",
+    "description": "High-energy beats, celebration & dance party tracks",
+    "icon": "PartyPopper",
+    "isDefault": true
+  },
+  {
+    "id": "rajasthani",
+    "name": "Rajasthani",
+    "description": "Traditional Rajasthani Folk & Heritage Marwari music",
+    "icon": "Flame",
+    "isDefault": true
+  }
+]
